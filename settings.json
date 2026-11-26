@@ -8,7 +8,7 @@
   "server": {
     "ip": "ModelSchool.aternos.me",
     "port": 19132,
-    "version": "1.21.1"
+    "version": "26.3"
   },
   "position": {
     "enabled": true,
